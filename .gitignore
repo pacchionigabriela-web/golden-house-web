@@ -1,0 +1,9 @@
+# Archivos temporales del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+
+# Notas internas: no hacen falta en el sitio publicado
+imagenes/LEEME.txt
+imagenes/servicios/LEEME.txt

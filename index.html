@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden House | Eventos & Espectáculos</title>
+<meta name="description" content="Golden House Eventos & Espectáculos. Producción integral de bodas, quinceañeros, cumpleaños, fiestas de promoción y eventos corporativos en Arequipa, Perú.">
+<meta name="theme-color" content="#151038">
+
+<!-- Open Graph (para cuando se comparta el enlace en Facebook / WhatsApp) -->
+<meta property="og:title" content="Golden House | Eventos & Espectáculos">
+<meta property="og:description" content="Más que eventos, creamos experiencias. Producción integral de eventos sociales y corporativos en Arequipa, Perú.">
+<meta property="og:image" content="imagenes/logo.jpg">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="imagenes/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#151038;          /* azul noche del logo */
+  --navy-2:#1E1850;
+  --ink:#100F24;
+  --ink-soft:#55516B;
+  --paper:#FBF9F5;
+  --paper-2:#F3EFE7;
+  --gold:#C09437;
+  --gold-lt:#DFBC6A;
+  --line:rgba(16,15,36,.12);
+  --line-lt:rgba(251,249,245,.16);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+section{padding:118px 0}
+.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:400;margin-bottom:22px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.16;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:24px}
+h3{font-size:1.45rem;margin-bottom:10px}
+p{color:var(--ink-soft)}
+.lead{font-size:1.1rem;max-width:64ch}
+.rule{width:54px;height:1px;background:var(--gold);margin:0 0 26px}
+
+/* ---------- NAV ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:60;padding:18px 0;transition:.35s ease}
+header.scrolled{background:rgba(21,16,56,.94);backdrop-filter:blur(12px);padding:10px 0;box-shadow:0 1px 0 var(--line-lt)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:auto;transition:height .35s ease}
+header.scrolled .brand img{height:38px}
+.brand-txt{font-family:var(--serif);font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper);line-height:1.1}
+.brand-txt small{display:block;font-family:var(--sans);font-size:8.5px;letter-spacing:.26em;color:var(--gold-lt);margin-top:2px}
+.menu{display:flex;align-items:center;gap:30px;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--paper)}
+.menu a{position:relative;padding-bottom:4px}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .3s ease}
+.menu a:hover::after{width:100%}
+.menu .btn-nav{border:1px solid var(--gold);padding:9px 20px;color:var(--gold-lt);transition:.3s}
+.menu .btn-nav::after{display:none}
+.menu .btn-nav:hover{background:var(--gold);color:var(--navy)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px;z-index:70}
+.burger span{display:block;width:24px;height:1px;background:var(--paper);margin:6px 0;transition:.3s}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  padding:150px 0 100px;background:var(--navy);overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background-image:url("imagenes/salon-2.jpg"),
+                   radial-gradient(70% 80% at 78% 25%, rgba(192,148,55,.55), transparent 60%);
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+  opacity:.32;filter:saturate(.9);
+}
+.hero-veil{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(21,16,56,.96) 0%,rgba(21,16,56,.82) 45%,rgba(21,16,56,.55) 100%);
+}
+.hero-inner{position:relative;z-index:3;max-width:720px;color:var(--paper)}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.6rem);color:var(--paper);margin-bottom:26px}
+.hero h1 em{font-style:italic;color:var(--gold-lt)}
+.hero p{color:rgba(251,249,245,.78);font-size:1.12rem;max-width:50ch;margin-bottom:40px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 32px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-family:var(--sans);border:1px solid var(--gold);transition:.3s ease;cursor:pointer;background:none}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-lt);border-color:var(--gold-lt)}
+.btn-outline{color:var(--gold-lt)}
+.btn-outline:hover{background:var(--gold);color:var(--navy)}
+.btn-dark{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+.btn-dark:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:0;margin-top:54px;border-top:1px solid var(--line-lt);padding-top:22px}
+.hero-tags span{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(251,249,245,.7);padding-right:26px;margin-right:26px;border-right:1px solid var(--line-lt)}
+.hero-tags span:last-child{border-right:0;margin-right:0;padding-right:0}
+
+/* ---------- NOSOTROS ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:76px;align-items:center}
+/* Panel de marca: el logo va centrado sobre el mismo azul del archivo,
+   así el recuadro de la imagen se funde con el fondo y no se nota el borde. */
+.photo{
+  position:relative;aspect-ratio:4/5;
+  background:url("imagenes/logo.jpg") center/74% auto no-repeat, var(--navy);
+}
+.photo::after{content:"";position:absolute;inset:16px;border:1px solid rgba(223,188,106,.5);pointer-events:none}
+.stats{display:flex;gap:44px;margin-top:42px;flex-wrap:wrap}
+.stat .n{font-family:var(--serif);font-size:2.1rem;color:var(--gold);line-height:1;letter-spacing:.01em}
+.stat .l{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;max-width:15ch}
+
+/* ---------- OSCURO ---------- */
+.dark{background:var(--navy);color:var(--paper)}
+.dark h2,.dark h3{color:var(--paper)}
+.dark p{color:rgba(251,249,245,.7)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:58px;border-top:1px solid var(--line-lt)}
+.pillar{padding:46px 38px;border-right:1px solid var(--line-lt);transition:background .35s ease}
+.pillar:last-child{border-right:0}
+.pillar:hover{background:rgba(192,148,55,.10)}
+.pillar .num{font-family:var(--serif);font-size:.9rem;color:var(--gold);letter-spacing:.24em;margin-bottom:18px}
+.vals{list-style:none;margin-top:6px}
+.vals li{position:relative;padding-left:18px;font-size:.95rem;color:rgba(251,249,245,.7)}
+.vals li::before{content:"";position:absolute;left:0;top:13px;width:6px;height:1px;background:var(--gold)}
+
+/* ---------- SERVICIOS ---------- */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.service{background:var(--paper);padding:44px 34px;transition:.35s ease;cursor:pointer;display:flex;flex-direction:column}
+.service:hover{background:#fff;transform:translateY(-4px)}
+.service:focus-visible{outline:1px solid var(--gold);outline-offset:-1px}
+.service .more{
+  margin-top:auto;padding-top:22px;display:inline-flex;align-items:center;gap:9px;
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  opacity:.65;transition:opacity .3s ease,gap .3s ease;
+}
+.service .more svg{width:15px;height:15px}
+.service:hover .more,.service:focus-visible .more{opacity:1;gap:15px}
+.service .ico{width:32px;height:32px;margin-bottom:24px;color:var(--gold)}
+.service h3{font-size:1.28rem}
+.service p{font-size:.94rem}
+
+/* ---------- GALERIA ----------
+   Tres piezas: el banner a todo el ancho arriba y las dos fotos del salón
+   debajo, en columnas iguales. */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:54px}
+.gallery figure{
+  position:relative;aspect-ratio:4/5;overflow:hidden;
+  background:radial-gradient(110% 90% at 40% 25%, rgba(192,148,55,.20), transparent 62%),
+             linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+}
+.gallery figure.wide{grid-column:span 2;aspect-ratio:2.45/1}
+.gallery figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(21,16,56,.55));opacity:0;transition:opacity .4s}
+.gallery figure:hover::after{opacity:1}
+/* Importante: estos selectores deben ser MÁS específicos que ".gallery figure",
+   de lo contrario el degradado de respaldo tapa la foto. */
+.gallery figure.g1{background-image:url("imagenes/salon-1.jpg"),radial-gradient(110% 90% at 40% 25%, rgba(192,148,55,.20), transparent 62%),linear-gradient(160deg,var(--navy),var(--navy-2))}
+.gallery figure.g2{background-image:url("imagenes/salon-2.jpg"),radial-gradient(110% 90% at 40% 25%, rgba(192,148,55,.20), transparent 62%),linear-gradient(160deg,var(--navy),var(--navy-2))}
+.gallery figure.g3{background-image:url("imagenes/banner.jpg"),radial-gradient(110% 90% at 40% 25%, rgba(192,148,55,.20), transparent 62%),linear-gradient(160deg,var(--navy),var(--navy-2))}
+
+/* ---------- FUNDADORA ---------- */
+.founder{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;max-width:900px;margin:0 auto;text-align:left}
+.founder .mark{width:132px;height:132px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:2.4rem;color:var(--gold);letter-spacing:.06em}
+.founder .quote{font-family:var(--serif);font-size:1.55rem;line-height:1.45;color:var(--ink);margin-bottom:16px}
+.dark .founder .quote{color:var(--paper)}
+.founder .who{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- PROCESO ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.step{border-top:1px solid var(--gold);padding-top:22px}
+.step .k{font-family:var(--serif);font-size:1.9rem;color:var(--gold-lt);line-height:1;margin-bottom:12px}
+.step h3{font-size:1.12rem}
+.step p{font-size:.92rem}
+
+/* ---------- CONTACTO ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:74px;margin-top:16px}
+.field{margin-bottom:24px}
+label{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px}
+input,textarea,select{width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:transparent;font-family:var(--sans);font-weight:300;font-size:1rem;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:0;border-bottom-color:var(--gold)}
+textarea{resize:vertical;min-height:104px}
+.info-item{padding:20px 0;border-bottom:1px solid var(--line)}
+.info-item .k{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.info-item .v{font-size:1.04rem;color:var(--ink)}
+.info-item a:hover{color:var(--gold)}
+.socials{display:flex;gap:12px;margin-top:26px}
+.socials a{width:44px;height:44px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink);transition:.3s}
+.socials a:hover{background:var(--navy);border-color:var(--navy);color:var(--gold-lt)}
+.socials svg{width:19px;height:19px}
+.map{margin-top:30px;border:1px solid var(--line);width:100%;height:230px;filter:grayscale(1) contrast(.95);transition:filter .4s}
+.map:hover{filter:none}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--navy);color:rgba(251,249,245,.6);padding:66px 0 30px;font-size:.9rem}
+.foot-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid var(--line-lt)}
+.foot-links{display:flex;gap:26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;flex-wrap:wrap}
+.foot-links a:hover{color:var(--gold-lt)}
+.foot-social{display:flex;gap:14px;margin-top:22px}
+.foot-social a{width:38px;height:38px;border:1px solid var(--line-lt);display:flex;align-items:center;justify-content:center;color:rgba(251,249,245,.75);transition:.3s}
+.foot-social a:hover{border-color:var(--gold);background:var(--gold);color:var(--navy)}
+.foot-social svg{width:17px;height:17px}
+.foot-bot{padding-top:24px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.78rem}
+
+/* ---------- VISOR DE GALERÍAS POR SERVICIO ---------- */
+.lb{position:fixed;inset:0;z-index:100;visibility:hidden;opacity:0;transition:opacity .3s ease,visibility .3s}
+.lb.open{visibility:visible;opacity:1}
+.lb-veil{position:absolute;inset:0;background:var(--navy)}
+.lb-scroll{position:relative;height:100%;overflow-y:auto;padding:96px 28px 70px}
+.lb-head{max-width:var(--max);margin:0 auto 30px;border-bottom:1px solid var(--line-lt);padding-bottom:20px}
+.lb-head .eyebrow{margin-bottom:12px}
+.lb-head h3{color:var(--paper);font-size:clamp(1.8rem,4vw,2.6rem);margin:0}
+.lb-close{
+  position:fixed;top:24px;right:26px;z-index:2;width:46px;height:46px;
+  border:1px solid var(--line-lt);background:rgba(21,16,56,.6);color:var(--paper);
+  cursor:pointer;font-family:var(--sans);font-size:22px;line-height:1;transition:.3s
+}
+.lb-close:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+/* Columnas tipo mosaico: cada foto conserva su proporción, no se recorta */
+.lb-grid{max-width:var(--max);margin:0 auto;column-count:2;column-gap:14px}
+.lb-grid img{width:100%;margin:0 0 14px;break-inside:avoid;background:var(--navy-2)}
+.lb-mas{
+  max-width:var(--max);margin:14px auto 0;padding-top:32px;
+  border-top:1px solid var(--line-lt);text-align:center
+}
+.lb-mas p{color:rgba(251,249,245,.7);margin-bottom:24px}
+.lb-mas .cta-row{justify-content:center}
+.lb-empty{max-width:520px;margin:70px auto;text-align:center}
+.lb-empty p{color:rgba(251,249,245,.7);margin-bottom:28px}
+.lb-empty .cta-row{justify-content:center}
+body.no-scroll{overflow:hidden}
+
+/* ---------- WHATSAPP FLOTANTE ---------- */
+.wa{position:fixed;right:22px;bottom:22px;z-index:80;width:54px;height:54px;border-radius:50%;background:var(--navy);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold-lt);box-shadow:0 8px 26px rgba(21,16,56,.28);transition:.3s}
+.wa:hover{background:var(--gold);color:var(--navy);transform:translateY(-3px)}
+.wa svg{width:25px;height:25px}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:980px){
+  section{padding:84px 0}
+  .split,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .pillars,.services{grid-template-columns:1fr}
+  .pillar{border-right:0;border-bottom:1px solid var(--line-lt)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:1fr 1fr}
+  .lb-grid{column-count:2}
+  .lb-scroll{padding:88px 20px 60px}
+  .gallery figure.wide{grid-column:span 2}
+  .founder{grid-template-columns:1fr;gap:26px;text-align:center}
+  .founder .mark{margin:0 auto}
+  .menu{
+    position:fixed;inset:0 0 0 auto;width:min(80vw,320px);background:var(--navy);
+    flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding:0 38px;
+    transform:translateX(100%);transition:transform .4s ease
+  }
+  .menu.open{transform:none}
+  .burger{display:block}
+  header{background:rgba(21,16,56,.94);padding:12px 0}
+}
+@media(max-width:560px){
+  body{font-size:16px}
+  .steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .gallery figure.wide{grid-column:auto;aspect-ratio:16/9}
+  .lb-grid{column-count:1}
+  .hero-tags span{border-right:0;padding-right:0;margin-right:0;flex:0 0 100%;padding-bottom:6px}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#inicio" class="brand">
+      <img src="imagenes/logo.jpg" alt="Golden House" onerror="this.style.display='none'">
+      <span class="brand-txt">Golden House<small>Eventos &amp; Espectáculos</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#proposito">Misión y Visión</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#local">Nuestro local</a>
+      <a href="#contacto" class="btn-nav">Cotizar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-veil"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Eventos &amp; Espectáculos · Arequipa, Perú</p>
+    <h1>Más que eventos,<br><em>creamos experiencias</em>.</h1>
+    <p>Diseñamos, organizamos y ejecutamos celebraciones sociales y corporativas de principio a fin, con estándares profesionales de producción, decoración e iluminación.</p>
+    <div class="cta-row">
+      <a href="https://wa.me/51980706043?text=Hola%20Golden%20House%2C%20quisiera%20cotizar%20un%20evento." target="_blank" rel="noopener" class="btn btn-gold">Cotizar por WhatsApp</a>
+      <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+    </div>
+    <div class="hero-tags">
+      <span>Eventos especiales</span>
+      <span>Servicios personalizados</span>
+      <span>Atención exclusiva</span>
+      <span>Momentos inolvidables</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NOSOTROS ===================== -->
+<section id="nosotros">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">Quiénes somos</p>
+      <div class="rule"></div>
+      <h2>Una casa dedicada al arte de celebrar.</h2>
+      <p class="lead">Golden House es una empresa dedicada a la organización y producción integral de eventos y espectáculos. Contamos con local propio, completamente equipado y acondicionado para celebraciones sociales y corporativas de distinta escala.</p>
+      <p class="lead" style="margin-top:16px">Nuestro trabajo abarca todas las etapas del evento: conceptualización, diseño de ambientación, montaje escenográfico, iluminación, sonido, coordinación de proveedores y dirección en el día central. Un solo equipo responsable, una sola línea de comunicación.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">Integral</div><div class="l">Producción de principio a fin</div></div>
+        <div class="stat"><div class="n">Propio</div><div class="l">Local equipado y acondicionado</div></div>
+        <div class="stat"><div class="n">A medida</div><div class="l">Servicio personalizado</div></div>
+      </div>
+    </div>
+    <div class="photo reveal" role="img" aria-label="Salón de Golden House ambientado para un evento"></div>
+  </div>
+</section>
+
+<!-- ===================== MISION / VISION / VALORES ===================== -->
+<section class="dark" id="proposito">
+  <div class="wrap">
+    <div class="reveal" style="max-width:700px">
+      <p class="eyebrow">Nuestro propósito</p>
+      <div class="rule"></div>
+      <h2>Lo que nos mueve y hacia dónde vamos.</h2>
+      <p class="lead">Cada celebración que producimos responde a una convicción: un evento bien ejecutado deja una huella permanente en quienes lo viven.</p>
+    </div>
+    <div class="pillars reveal">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>Misión</h3>
+        <p>Brindar servicios de organización y producción de eventos con altos estándares de calidad, transformando cada celebración en una experiencia significativa mediante un servicio personalizado, creativo y responsable.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>Visión</h3>
+        <p>Consolidarnos como la empresa de eventos y espectáculos de mayor prestigio en la región Arequipa, reconocida por la excelencia de sus producciones, la calidez de su atención y la confianza que genera en cada cliente.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Valores</h3>
+        <ul class="vals">
+          <li>Compromiso con cada cliente</li>
+          <li>Responsabilidad y puntualidad</li>
+          <li>Creatividad e innovación</li>
+          <li>Transparencia en el servicio</li>
+          <li>Trabajo en equipo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICIOS ===================== -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="reveal" style="max-width:660px">
+      <p class="eyebrow">Servicios</p>
+      <div class="rule"></div>
+      <h2>Producción integral para cada tipo de celebración.</h2>
+      <p class="lead">Cada servicio puede contratarse de forma modular o como producción llave en mano, incluyendo local, ambientación, iluminación, sonido y coordinación.</p>
+    </div>
+
+    <div class="services reveal">
+      <article class="service" tabindex="0" role="button" data-gal="bodas">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 21s-7-4.4-7-10a7 7 0 0114 0c0 5.6-7 10-7 10z"/><path d="M9.5 10.5l2.5 2.5 2.5-2.5"/></svg>
+        <h3>Bodas</h3>
+        <p>Producción nupcial completa: diseño de ambientación, montaje de ceremonia y recepción, iluminación escénica, protocolo y coordinación del día central.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="service" tabindex="0" role="button" data-gal="quinceaneros">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M4 8l3 12h10l3-12M4 8l4-4h8l4 4M4 8h16"/><path d="M10 12v4M14 12v4"/></svg>
+        <h3>Quinceañeros</h3>
+        <p>Fiestas de quince años con concepto temático personalizado, escenografía a medida, vals coreografiado, efectos especiales y animación profesional.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="service" tabindex="0" role="button" data-gal="cumpleanos">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M4 21v-7h16v7zM4 14l2-5h12l2 5M12 9V6M12 6a2 2 0 112 2M12 6a2 2 0 10-2 2"/></svg>
+        <h3>Cumpleaños</h3>
+        <p>Celebraciones de cumpleaños para todas las edades, con decoración temática, servicio de recepción, música, animación y logística integral del evento.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="service" tabindex="0" role="button" data-gal="corporativos">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M3 21V8l9-5 9 5v13M3 21h18M9 21v-5h6v5M8 11h1.5M14.5 11H16"/></svg>
+        <h3>Eventos corporativos</h3>
+        <p>Aniversarios institucionales, lanzamientos de producto, convenciones, capacitaciones, cenas de fin de año y activaciones de marca con soporte audiovisual.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="service" tabindex="0" role="button" data-gal="sociales">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="9" cy="8" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 14c2.8 0 5 2.2 5 5"/></svg>
+        <h3>Eventos sociales</h3>
+        <p>Bautizos, primeras comuniones, aniversarios, reuniones familiares y confraternidades, con atención personalizada y montaje adaptado a cada aforo.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="service" tabindex="0" role="button" data-gal="promocion">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M5 4h14v3a7 7 0 01-14 0zM5 6H3v1a3 3 0 003 3M19 6h2v1a3 3 0 01-3 3M9 20h6M12 14v6"/></svg>
+        <h3>Fiestas de promoción</h3>
+        <p>Promociones escolares y universitarias: cena de gala, pista de baile, iluminación de espectáculo, DJ, animación y cobertura fotográfica del evento.</p>
+        <span class="more">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LOCAL / GALERIA ===================== -->
+<section id="local" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="reveal" style="max-width:660px">
+      <p class="eyebrow">Nuestro local</p>
+      <div class="rule"></div>
+      <h2>Un espacio pensado para la escena.</h2>
+      <p class="lead">Salón amplio con pista de baile, escenario, sistema de iluminación decorativa y arquitectónica, drapeados, mobiliario y menaje completo. Adaptable a distintos formatos de montaje según el tipo de celebración.</p>
+    </div>
+    <div class="gallery reveal">
+      <figure class="g3 wide" role="img" aria-label="Vista general del salón de eventos Golden House"></figure>
+      <figure class="g2" role="img" aria-label="Araña de luces e iluminación decorativa del salón"></figure>
+      <figure class="g1" role="img" aria-label="Montaje de mesas y menaje para recepción"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FUNDADORA ===================== -->
+<section class="dark">
+  <div class="wrap founder reveal">
+    <div class="mark">YC</div>
+    <div>
+      <p class="quote">«Cada evento que recibimos es una historia distinta. Nuestro trabajo es cuidarla en cada detalle, para que quede en la memoria de quienes la celebran.»</p>
+      <p class="who">Yessica Carpio · Fundadora y directora de Golden House</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESO ===================== -->
+<section>
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <div class="rule"></div>
+      <h2>Un proceso claro en cuatro etapas.</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="k">01</div><h3>Asesoría inicial</h3><p>Reunión para conocer el objetivo del evento, la fecha, el número de invitados y el presupuesto disponible.</p></div>
+      <div class="step"><div class="k">02</div><h3>Propuesta y cotización</h3><p>Concepto creativo, propuesta de ambientación y cotización detallada por partidas, sin costos ocultos.</p></div>
+      <div class="step"><div class="k">03</div><h3>Producción y montaje</h3><p>Coordinación de proveedores, montaje escenográfico, pruebas de sonido e iluminación según cronograma.</p></div>
+      <div class="step"><div class="k">04</div><h3>Ejecución del evento</h3><p>Dirección y supervisión durante toda la celebración, cierre y desmontaje. Acompañamos hasta el final.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section id="contacto" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px">
+      <p class="eyebrow">Contacto</p>
+      <div class="rule"></div>
+      <h2>Cuéntanos qué deseas celebrar.</h2>
+      <p class="lead">Escríbenos y recibe una propuesta personalizada para tu evento. Atendemos todas las consultas dentro de las 24 horas.</p>
+    </div>
+
+    <div class="contact-grid reveal">
+      <form id="form">
+        <div class="field"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" required></div>
+        <div class="field"><label for="tel">Teléfono / WhatsApp</label><input id="tel" name="tel" type="tel" required></div>
+        <div class="field">
+          <label for="tipo">Tipo de evento</label>
+          <select id="tipo" name="tipo">
+            <option>Boda</option>
+            <option>Quinceañero</option>
+            <option>Cumpleaños</option>
+            <option>Evento corporativo</option>
+            <option>Evento social</option>
+            <option>Fiesta de promoción</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="field"><label for="fecha">Fecha estimada</label><input id="fecha" name="fecha" type="date"></div>
+        <div class="field"><label for="msg">Detalles del evento</label><textarea id="msg" name="msg" placeholder="Número aproximado de invitados, horario, servicios que necesitas..."></textarea></div>
+        <button type="submit" class="btn btn-dark">Enviar consulta por WhatsApp</button>
+      </form>
+
+      <div>
+        <div class="info-item">
+          <div class="k">Teléfono / WhatsApp</div>
+          <div class="v"><a href="https://wa.me/51980706043" target="_blank" rel="noopener">980 706 043</a></div>
+        </div>
+        <div class="info-item">
+          <div class="k">Dirección</div>
+          <div class="v"><a href="https://www.google.com/maps/search/?api=1&amp;query=-16.350403,-72.205317" target="_blank" rel="noopener">Calle Sabandía, Majes, Arequipa</a></div>
+          <div style="font-size:.88rem;color:var(--ink-soft);margin-top:4px">Asoc. ASMIENDIMA Mz. O Lt. 17 · frente a la empresa Laive</div>
+        </div>
+        <div class="info-item">
+          <div class="k">Atención</div>
+          <div class="v">Lunes a domingo, previa cita</div>
+        </div>
+
+        <div class="info-item" style="border-bottom:0;padding-bottom:0">
+          <div class="k">Síguenos</div>
+          <div class="v">@goldenhouse_eventos</div>
+        </div>
+
+        <div class="socials">
+          <!-- Redes oficiales de Golden House -->
+          <a href="https://www.facebook.com/p/Golden-House-100083381956593/" target="_blank" rel="noopener" aria-label="Facebook de Golden House" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/goldenhouse_eventos/" target="_blank" rel="noopener" aria-label="Instagram de Golden House" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@goldenhouse_eventos" target="_blank" rel="noopener" aria-label="TikTok de Golden House" title="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v12.1a2.4 2.4 0 11-2.4-2.4c.2 0 .4 0 .6.1v-2.8a5.2 5.2 0 102.2 4.3V9.1a6.3 6.3 0 003.6 1.1V7.5a3.6 3.6 0 01-3.6-3.6V3z"/></svg>
+          </a>
+          <a href="https://wa.me/51980706043" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.3-.2-2.6.7.7-2.5-.2-.3A8 8 0 0112 4zm-3 4c-.2 0-.5 0-.7.4-.3.4-.9 1-.9 2.2s.9 2.5 1 2.7c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+          </a>
+        </div>
+
+        <iframe class="map" title="Ubicación de Golden House"
+          src="https://www.google.com/maps?q=-16.350403,-72.205317&z=16&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="brand" style="margin-bottom:12px">
+          <img src="imagenes/logo.jpg" alt="Golden House" style="height:54px" onerror="this.style.display='none'">
+          <span class="brand-txt">Golden House<small>Eventos &amp; Espectáculos</small></span>
+        </div>
+        <p style="max-width:38ch">Producción integral de eventos sociales y corporativos en Arequipa, Perú.</p>
+      </div>
+      <div>
+        <div class="foot-links">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#proposito">Misión y Visión</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#local">Local</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/p/Golden-House-100083381956593/" target="_blank" rel="noopener" aria-label="Facebook de Golden House" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/goldenhouse_eventos/" target="_blank" rel="noopener" aria-label="Instagram de Golden House" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@goldenhouse_eventos" target="_blank" rel="noopener" aria-label="TikTok de Golden House" title="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v12.1a2.4 2.4 0 11-2.4-2.4c.2 0 .4 0 .6.1v-2.8a5.2 5.2 0 102.2 4.3V9.1a6.3 6.3 0 003.6 1.1V7.5a3.6 3.6 0 01-3.6-3.6V3z"/></svg>
+          </a>
+          <a href="https://wa.me/51980706043" target="_blank" rel="noopener" aria-label="WhatsApp de Golden House" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.3-.2-2.6.7.7-2.5-.2-.3A8 8 0 0112 4zm-3 4c-.2 0-.5 0-.7.4-.3.4-.9 1-.9 2.2s.9 2.5 1 2.7c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; <span id="year"></span> Golden House. Todos los derechos reservados.</span>
+      <span>Calle Sabandía, Majes, Arequipa · 980 706 043</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== VISOR DE GALERÍAS ===================== -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+  <div class="lb-veil" data-cerrar></div>
+  <button class="lb-close" id="lb-close" aria-label="Cerrar galería">&times;</button>
+  <div class="lb-scroll" data-cerrar>
+    <div class="lb-head">
+      <p class="eyebrow">Galería</p>
+      <h3 id="lb-title"></h3>
+    </div>
+    <div id="lb-body"></div>
+  </div>
+</div>
+
+<a class="wa" href="https://wa.me/51980706043?text=Hola%20Golden%20House%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.3-.2-2.6.7.7-2.5-.2-.3A8 8 0 0112 4zm-3 4c-.2 0-.5 0-.7.4-.3.4-.9 1-.9 2.2s.9 2.5 1 2.7c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.5.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg>
+</a>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+var header = document.getElementById('header');
+window.addEventListener('scroll', function () {
+  header.classList.toggle('scrolled', window.scrollY > 30);
+});
+
+var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+burger.addEventListener('click', function () { menu.classList.toggle('open'); });
+menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') menu.classList.remove('open'); });
+
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) {
+    if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+}, { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+/* ============================================================
+   GALERÍAS POR TIPO DE EVENTO
+   ------------------------------------------------------------
+   Para agregar fotos: guárdalas en  imagenes/servicios/
+   y escribe aquí el nombre del archivo entre comillas.
+   Ejemplo:  fotos: ["boda-1.jpg", "boda-2.jpg", "boda-3.jpg"]
+   Si la lista está vacía, se muestra un aviso amable en su lugar.
+   ============================================================ */
+var GALERIAS = {
+  bodas: {
+    titulo: 'Bodas',
+    fotos: ['boda-7.jpg', 'boda-2.jpg', 'boda-4.jpg', 'boda-3.jpg']
+  },
+  quinceaneros: {
+    titulo: 'Quinceañeros',
+    fotos: ['quince-3.jpg', 'quince-1.jpg', 'quince-2.jpg', 'quince-6.jpg']
+  },
+  cumpleanos: {
+    titulo: 'Cumpleaños',
+    fotos: ['cumple-3.jpg', 'cumple-5.jpg', 'cumple-1.jpg', 'cumple-2.jpg']
+  },
+  corporativos: {
+    titulo: 'Eventos corporativos',
+    fotos: ['corporativo-7.jpg', 'corporativo-3.jpg', 'corporativo-1.jpg', 'corporativo-8.jpg']
+  },
+  sociales: {
+    titulo: 'Eventos sociales',
+    fotos: ['social-1.jpg', 'social-2.jpg']
+  },
+  promocion: {
+    titulo: 'Fiestas de promoción',
+    fotos: ['promo-3.jpg', 'promo-2.jpg', 'promo-5.jpg', 'promo-1.jpg']
+  }
+};
+
+var lb = document.getElementById('lb');
+var lbTitle = document.getElementById('lb-title');
+var lbBody = document.getElementById('lb-body');
+var ultimoFoco = null;
+
+function abrirGaleria(clave) {
+  var g = GALERIAS[clave];
+  if (!g) return;
+
+  lbTitle.textContent = g.titulo;
+
+  if (g.fotos.length) {
+    var grid = document.createElement('div');
+    grid.className = 'lb-grid';
+    g.fotos.forEach(function (archivo, i) {
+      var img = document.createElement('img');
+      img.src = 'imagenes/servicios/' + archivo;
+      img.alt = g.titulo + ' — foto ' + (i + 1) + ' de Golden House';
+      img.loading = 'lazy';
+      grid.appendChild(img);
+    });
+    lbBody.innerHTML = '';
+    lbBody.appendChild(grid);
+
+    /* Pie: estas son solo una muestra, el resto está en Instagram o por WhatsApp */
+    var mas = document.createElement('div');
+    mas.className = 'lb-mas';
+    mas.innerHTML =
+      '<p>Estas son solo algunas. Tenemos muchas más de ' + g.titulo.toLowerCase() + '.</p>' +
+      '<div class="cta-row">' +
+        '<a class="btn btn-gold" target="_blank" rel="noopener" ' +
+          'href="https://www.instagram.com/goldenhouse_eventos/">Ver más en Instagram</a>' +
+        '<a class="btn btn-outline" target="_blank" rel="noopener" ' +
+          'href="https://wa.me/51980706043?text=' +
+          encodeURIComponent('Hola Golden House, quisiera ver más fotos de ' + g.titulo.toLowerCase() + '.') +
+          '">Pedir más fotos por WhatsApp</a>' +
+      '</div>';
+    lbBody.appendChild(mas);
+  } else {
+    lbBody.innerHTML =
+      '<div class="lb-empty">' +
+        '<p>Estamos preparando esta galería. Mientras tanto puedes ver nuestros trabajos ' +
+        'en Instagram o escribirnos para pedir fotos de eventos similares.</p>' +
+        '<div class="cta-row">' +
+          '<a class="btn btn-gold" target="_blank" rel="noopener" ' +
+            'href="https://wa.me/51980706043?text=' +
+            encodeURIComponent('Hola Golden House, quisiera ver fotos de ' + g.titulo + '.') +
+            '">Pedir fotos por WhatsApp</a>' +
+          '<a class="btn btn-outline" target="_blank" rel="noopener" ' +
+            'href="https://www.instagram.com/goldenhouse_eventos/">Ver Instagram</a>' +
+        '</div>' +
+      '</div>';
+  }
+
+  ultimoFoco = document.activeElement;
+  lb.hidden = false;
+  requestAnimationFrame(function () { lb.classList.add('open'); });
+  document.body.classList.add('no-scroll');
+  document.getElementById('lb-close').focus();
+}
+
+function cerrarGaleria() {
+  lb.classList.remove('open');
+  document.body.classList.remove('no-scroll');
+  setTimeout(function () {
+    lb.hidden = true;
+    lbBody.innerHTML = '';
+    if (ultimoFoco) ultimoFoco.focus();
+  }, 300);
+}
+
+document.querySelectorAll('.service[data-gal]').forEach(function (card) {
+  card.addEventListener('click', function () { abrirGaleria(card.dataset.gal); });
+  card.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirGaleria(card.dataset.gal); }
+  });
+});
+
+document.getElementById('lb-close').addEventListener('click', cerrarGaleria);
+lb.addEventListener('click', function (e) {
+  /* Cierra al hacer clic fuera de las fotos, no sobre ellas */
+  if (e.target.hasAttribute('data-cerrar')) cerrarGaleria();
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && !lb.hidden) cerrarGaleria();
+});
+
+/* El formulario arma el mensaje y lo abre directamente en WhatsApp */
+document.getElementById('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var texto =
+    'Hola Golden House, quisiera cotizar un evento.\n\n' +
+    'Nombre: ' + f.nombre.value + '\n' +
+    'Telefono: ' + f.tel.value + '\n' +
+    'Tipo de evento: ' + f.tipo.value + '\n' +
+    'Fecha estimada: ' + (f.fecha.value || 'Por definir') + '\n' +
+    'Detalles: ' + (f.msg.value || '-');
+  window.open('https://wa.me/51980706043?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
